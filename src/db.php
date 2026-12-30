@@ -2989,6 +2989,8 @@ HTML
                     break;
                 case 'pragma':
                     break;
+                case 'drop':
+                    break;
                 default:
                     if (defined(WP_DEBUG) && WP_DEBUG) {
                         break;
